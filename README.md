@@ -74,6 +74,6 @@ Software developer
 
 
 
-Let's Connect: stellamutai.dev@gmail.com
+Let's Connect
 
 I’m open to collaborating on projects and contributing to innovative products.
